@@ -9,7 +9,8 @@ I spent many hours in my room going through the animation with my body, marking 
 ## PROGRAMMING ##
 This was my biggest mistake in the process. Whenever I encountered a major bug in gameplay, I added more code on top of my character controller to fix it, rather than to rework the already overly large, not optimized, and overall just not great script that is CharacterMove. In fact, I already redid the character controller, and it ended up better, but still bad. Below is a list of some things I'd change if I were to redo it: 
 
-1.Make the InputBuffer system its own script in the game manager. I ended up copying that script multiple times in the menus, which added an excessive amount of updates and frankly it's one of my biggest gropes. 
+
+1. Make the InputBuffer system its own script in the game manager. I ended up copying that script multiple times in the menus, which added an excessive amount of updates and frankly it's one of my biggest gropes. 
 
 2. Actually use the InputBuffer to buffer things, instead of having the small amount of buffering currently in my game. I didn't realize just how beneficial buffering is, until it was gone. If you are even a single frame early on an input, the game won't recognize it, and you're left standing still. 
 
